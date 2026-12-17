@@ -40,7 +40,7 @@ h1{font-family:'Shippori Mincho',serif;font-size:62px;letter-spacing:14px;font-w
 <div style="text-align:center;margin-top:14px;"><a href="./" style="font-size:22px;color:#9A8E82;text-decoration:none;">← 月の一覧へ</a></div>
 <script>
 const V={nh:['日本橋','日本橋 自宅','#8ba888','#eef2ec'],yu:['湯島','湯島 麟祥院','#7e9fbf','#e7eef6'],su:['砂町','砂町 亀高神社','#b09a7e','#f3ede5'],ki:['清澄白河','清澄白河 フカダソウ','#a796c4','#ede8f4'],ka:['巣鴨','巣鴨 鴨ヨガ','#c78e9f'],ar:['北砂アリオ','北砂 メゾンカルチャー','#c49468','#f6efe8']};
-const E={6:[['10:00','yu']],7:[['10:15','su']],8:[['10:30','nh']],12:[['10:30','nh'],['14:00','ka']],13:[['10:30','nh']],14:[['10:15','su']],15:[['10:00','nh']],19:[['14:00','nh']],20:[['10:00','yu']],21:[['10:15','su']],22:[['10:30','nh']],25:[['10:30','nh'],['14:00','nh']],26:[['10:30','nh']],27:[['10:30','ki']],28:[['10:15','su']],29:[['10:30','nh']]};const HOL=[1,11];
+const E={6:[['10:00','yu']],7:[['10:15','su']],8:[['10:30','nh']],12:[['10:30','nh'],['14:00','ka']],13:[['10:30','nh']],14:[['10:15','su']],15:[['10:00','nh']],19:[['14:00','nh']],20:[['10:00','yu']],21:[['10:15','su']],25:[['10:30','nh'],['14:00','nh']],26:[['10:30','nh']],27:[['10:30','ki']],28:[['10:15','su']],29:[['10:30','nh']]};const HOL=[1,11];
 const lg=document.getElementById('legend');
 ['nh','yu','su','ki','ka'].forEach(k=>{lg.insertAdjacentHTML('beforeend',`<div class="chip"><span class="dot" style="background:${V[k][2]}"></span>${V[k][1]}</div>`)});
 const g=document.getElementById('grid');const first=5;let h='';
